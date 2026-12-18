@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) [![코드 라이선스: MIT](https://img.shields.io/badge/License-MIT-3DA639)](LICENSE) [![검증](https://github.com/jinwon25/KBO-predictor/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/jinwon25/KBO-predictor/actions/workflows/checks.yml)
 
-2026 스탯티즈 대학생 승부예측 대회에서 4인 팀으로 **경기 전 승리 확률 계산부터 마감 전 제출·결과 추적·시즌 평가까지** 맡았습니다. 저는 중앙대학교 **최강이조** 팀원으로 데이터 처리·모델 개발·웹 대시보드·서버 운영에 참여했습니다.
+2026 프로야구 GO! 대학생 승부예측대회에서 4인 팀으로 **경기 전 승리 확률 계산부터 마감 전 제출·결과 추적·시즌 평가까지** 맡았습니다. 저는 중앙대학교 **최강이조** 팀원으로 데이터 처리·모델 개발·웹 대시보드·서버 운영에 참여했습니다.
 
 ## 문서 읽기 안내
 
@@ -13,7 +13,7 @@
 | 항목 | 내용 |
 | --- | --- |
 | 분석 질문 | 승리 확률은 얼마나 정확한가, 마감 전 접수됐는가, 모델별 성적을 같은 조건에서 비교할 수 있는가? |
-| 대회·팀 | 2026 스탯티즈 대학생 승부예측 대회 · 중앙대학교 최강이조 · 4인 팀 |
+| 대회·팀 | 2026 프로야구 GO! 대학생 승부예측대회 · 중앙대학교 최강이조 · 4인 팀 |
 | 관측 단위·자료 | 경기 하나. 경기번호로 예측·접수·결과를 연결했습니다. |
 | 주요 방법 | 경기 전 입력 시점 점검 · 동일 경기 모델 비교 · Brier·LogLoss · SQL 대조 · 날짜·기간 단위 불확실성 분석 |
 | 도구 | Python·LightGBM·Flask로 예측 및 웹 운영, SQLite·SQL로 시즌 결산 |
